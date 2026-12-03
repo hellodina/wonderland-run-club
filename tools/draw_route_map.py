@@ -100,7 +100,11 @@ for i, (name, lon, lat, side) in enumerate(stops):
         d.text((x - 56 * S, y), name, font=f_lab, fill=ORANGE, anchor="rm")
 
 # Type.
-d.text((W / 2, 150 * S), "LOOP A", font=f_title, fill=ORANGE, anchor="mm")
+TITLE = sys.argv[4] if len(sys.argv) > 4 else "LOOP"
+size = 230
+while ImageFont.truetype(FONT, size * S).getlength(TITLE) > (W - 120 * S) and size > 60:
+    size -= 4
+d.text((W / 2, 150 * S), TITLE, font=ImageFont.truetype(FONT, size * S), fill=ORANGE, anchor="mm")
 d.text((W / 2, 320 * S), f"{miles:.1f} MI  ·  ARTS DISTRICT + LITTLE TOKYO  ·  FLAT",
        font=f_sub, fill=(220, 110, 215), anchor="mm")
 d.text((W / 2, 1760 * S), "WONDERLAND", font=f_sub, fill=ORANGE, anchor="mm")
