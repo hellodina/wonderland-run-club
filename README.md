@@ -19,7 +19,7 @@ All of this runs in Lens Studio's Preview. None of it has been tried on real gla
 
 - **Palm-up stats.** Turn your palm up to see pace and distance. Nothing stays on screen otherwise.
 - **Share card.** A post-run card with your real stats next to the joy tags you dropped, on a top-down map of the route.
-- **Shared map.** Lasting tags (a view, a tree, a mural) stay for others to find. Moment tags (a dog, a musician) live on your card and drop off the map.
+- **Shared map.** Lasting tags (a view, a tree, a mural) stay for others to find. Moment tags (animals, a musician) live on your card and drop off the map.
 - **Landmark routes.** Loops past famous LA trees and street murals, preloaded as built-in tags.
 
 ## How it's built
