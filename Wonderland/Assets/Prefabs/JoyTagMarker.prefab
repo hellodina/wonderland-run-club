@@ -1,0 +1,59 @@
+- !<ObjectPrefab/ff90d54b-9c88-410b-8d7e-074084a53e4e>
+  PackagePath: ""
+  objects:
+    - !<own> ec2e3e6e-45ff-4402-b100-59d872304d73
+  LazyLoading: false
+  RetainAssets: true
+  PreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
+- !<RenderMeshVisual/04befb39-5762-45eb-93ce-5774bb71ff81>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 9dde8296-b65e-401f-8956-e42c7bb78fca
+  Mesh: !<reference> 8ceca8c9-3a5a-49f5-8dcf-616f12073944
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/69dc9d84-313c-46eb-86ee-de6c3401ee75>
+  PrefabRemaps:
+    []
+  Name: MarkerVisual
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 90.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 30.000000, y: 30.000000, z: 30.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 04befb39-5762-45eb-93ce-5774bb71ff81
+- !<SceneObject/ec2e3e6e-45ff-4402-b100-59d872304d73>
+  PrefabRemaps:
+    - 04befb39-5762-45eb-93ce-5774bb71ff81: 04befb39-5762-45eb-6c31-a88b448e007e
+    - 69dc9d84-313c-46eb-86ee-de6c3401ee75: 69dc9d84-313c-46eb-7911-2193cbfe118a
+    - ec2e3e6e-45ff-4402-b100-59d872304d73: ec2e3e6e-45ff-4402-4eff-a6278dcfb28c
+  Name: JoyTagMarker
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -300.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 69dc9d84-313c-46eb-86ee-de6c3401ee75
+  Components:
+    []

@@ -1,0 +1,20 @@
+# Secrets
+.env
+*.pem
+
+# Placeholder art
+art-output/v1-placeholder/
+
+# Lens Studio per-user / generated
+Wonderland/Cache/
+Wonderland/Workspaces/
+Wonderland/PluginsUserPreferences/
+Wonderland/Support/
+Wonderland/Plugins/
+Wonderland/.virtual-scene.json
+*.lock
+
+# OS / Python
+.DS_Store
+__pycache__/
+Wonderland/.font_tmp/

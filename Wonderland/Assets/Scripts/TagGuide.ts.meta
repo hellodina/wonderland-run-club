@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/34b095aa-4a89-4b52-b1cb-5d616258c6ef>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 80959113-84d5-421b-b87c-1328d7526fdd
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 80959113-84d5-421b-b87c-1328d7526fdd
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> da1ad313-2bda-499f-9288-c838999f3a7c
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/da1ad313-2bda-499f-9288-c838999f3a7c>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: b26d4419-d08e-4268-bc6a-736e354cec16
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    debugSpokenLabel: false
+    joyTagDropper: false
+    text: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - joyTagDropper: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      text: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      debugSpokenLabel: ""
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 joyTagDropper
+    - // @input Component.Text text
+    - '// @input string debugSpokenLabel {"hint":"Editor testing only: pretend you said this after each pinch. Leave empty to use the real mic."}'

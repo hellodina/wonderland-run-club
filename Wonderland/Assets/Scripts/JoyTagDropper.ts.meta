@@ -1,0 +1,56 @@
+- !<AssetImportMetadata/b1b43d13-dfbd-4151-a15f-2b6db6eb20b0>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 644df7d2-f90f-450e-a4bf-07e579f50711
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 644df7d2-f90f-450e-a4bf-07e579f50711
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 77f911e0-6dae-41eb-8215-1c35488880ac
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/77f911e0-6dae-41eb-8215-1c35488880ac>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: ad4b612d-c8ce-4d77-ad2c-e3acc7120707
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cooldownSec: false
+    dropDistance: false
+    dropHeight: false
+    markerPrefab: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - markerPrefab: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      dropDistance: !<float> 100.000000
+      dropHeight: !<float> -25.000000
+      cooldownSec: 1.500000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.ObjectPrefab markerPrefab
+    - '// @input float dropDistance = 100 {"hint":"How far ahead of you the marker appears (cm)"}'
+    - '// @input float dropHeight = -25 {"hint":"Marker height relative to your eyes (cm, negative = lower)"}'
+    - '// @input float cooldownSec = 1.5 {"hint":"Seconds to ignore pinches after a drop, so one pinch = one tag"}'
